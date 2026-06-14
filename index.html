@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Form — Minimal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Контактна форма</h1>
+
+    <form id="contactForm" novalidate>
+
+        <div class="field">
+            <input id="name" type="text" aria-describedby="err-name" required>
+            <label for="name">Ім'я</label>
+            <span class="icon"></span>
+            <small id="err-name" class="error"></small>
+        </div>
+
+        <div class="field">
+            <input id="email" type="email" aria-describedby="err-email" required>
+            <label for="email">Email</label>
+            <span class="icon"></span>
+            <small id="err-email" class="error"></small>
+        </div>
+
+        <div class="field">
+            <input id="phone" type="text" aria-describedby="err-phone" required>
+            <label for="phone">Телефон</label>
+            <span class="icon"></span>
+            <small id="err-phone" class="error"></small>
+        </div>
+
+        <div class="field">
+            <select id="topic" aria-describedby="err-topic" required>
+                <option value="">Оберіть тему</option>
+                <option>Питання</option>
+                <option>Співпраця</option>
+                <option>Підтримка</option>
+            </select>
+            <label class="select-label">Тема</label>
+            <span class="icon"></span>
+            <small id="err-topic" class="error"></small>
+        </div>
+
+        <div class="field">
+            <textarea id="message" maxlength="500" aria-describedby="err-message" required></textarea>
+            <label for="message">Повідомлення</label>
+            <span class="icon"></span>
+            <div class="counter"><span id="msgCount">0</span>/500</div>
+            <small id="err-message" class="error"></small>
+        </div>
+
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+
+        <button id="submitBtn" disabled>Відправити</button>
+
+        <p id="success" class="success"></p>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+body {
+  background:#f9f9f9;
+  color:#222;
+  font-family:Arial, sans-serif;
+  padding:20px;
+}
+
+.container {
+  max-width:500px;
+  margin:auto;
+}
+
+h1 {
+  text-align:center;
+  margin-bottom:25px;
+  font-weight:600;
+}
+
+.field {
+  position: relative;
+  margin-bottom: 22px;
+}
+
+label {
+  display:block;
+  margin-bottom:6px;
+  font-size:14px;
+  color:#555;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 15px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color:#2196f3;
+  box-shadow:0 0 4px rgba(33,150,243,0.2);
+  outline:none;
+}
+
+textarea {
+  height:120px;
+  resize:none;
+}
+
+input.valid, select.valid, textarea.valid {
+  border-color:#4caf50;
+}
+
+input.invalid, select.invalid, textarea.invalid {
+  border-color:#f44336;
+}
+
+input.valid::after,
+select.valid::after,
+textarea.valid::after,
+input.invalid::after,
+select.invalid::after,
+textarea.invalid::after {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+  opacity: 1;
+}
+
+input.valid::after,
+select.valid::after,
+textarea.valid::after {
+  content: "✓";
+  color: #4caf50;
+}
+
+input.invalid::after,
+select.invalid::after,
+textarea.invalid::after {
+  content: "✗";
+  color: #f44336;
+}
+
+.error {
+  color:#f44336;
+  font-size:12px;
+  margin-top:4px;
+  height:14px;
+}
+
+.counter {
+  font-size:12px;
+  text-align:right;
+  margin-top:4px;
+  color:#777;
+}
+
+.progress {
+  width:100%;
+  height:8px;
+  background:#e0e0e0;
+  border-radius:4px;
+  margin:15px 0;
+}
+
+#progressBar {
+  height:100%;
+  width:0%;
+  background:#2196f3;
+  border-radius:4px;
+  transition:width 0.3s ease;
+}
+
+button {
+  width:100%;
+  padding:12px;
+  background:#2196f3;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+  color:#fff;
+  transition:background 0.2s ease;
+}
+
+button:disabled {
+  background:#9ec9f5;
+  cursor:not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background:#1976d2;
+}
+
+.success {
+  text-align:center;
+  margin-top:15px;
+  color:#4caf50;
+}
